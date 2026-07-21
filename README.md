@@ -1,7 +1,7 @@
 <h1 align="center">Olá! Eu sou o Arthur Borges 👋</h1>
 
 <p align="center">
-  Desenvolvedor Backend Java • Python • Spring Boot
+  Desenvolvedor Backend em formação • Java • Python • Spring Boot
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 - 💼 Desenvolvedor Backend em constante evolução
 - ☕ Focado em Java e Spring Boot
-- 🐍 Experiência com Python para automações e APIs
+- 🐍 Utilizo Python para automações e projetos de estudo
 - 🗄️ Estudando bancos de dados relacionais e SQL
 - 📚 Sempre desenvolvendo novos projetos para aprender na prática
 - 📍 Goiânia - GO, Brasil
@@ -28,25 +28,25 @@
 ### Linguagens
 
 <p>
-<img src="https://skillicons.dev/icons?i=java,python" />
+  <img src="https://skillicons.dev/icons?i=java,python" />
 </p>
 
 ### Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=spring" />
+  <img src="https://skillicons.dev/icons?i=spring" />
 </p>
 
 ### Banco de Dados
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql" />
+  <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
 ### Ferramentas
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,idea,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,idea,vscode" />
 </p>
 
 ---
@@ -65,21 +65,15 @@
 
 ## ⭐ Projetos em destaque
 
-🔹 **ControlMed API**
+🔹 **[ControlMed API](https://github.com/borges1202/ControlMed_api)**
 
 API REST desenvolvida com Java para gerenciamento de medicamentos.
 
-**Tecnologias**
+**Tecnologias:** Java, Spring Boot e REST API.
 
-- Java
-- Spring Boot
-- REST API
+🔹 **[RestaurantePython](https://github.com/borges1202/RestaurantePython)**
 
----
-
-🔹 **Python API**
-
-Projeto voltado ao estudo de consumo e criação de APIs utilizando Python.
+Aplicação em Python para praticar classes, encapsulamento, avaliações e média de notas.
 
 ---
 
@@ -94,13 +88,10 @@ Acredito que aprender continuamente e desenvolver projetos práticos é a melhor
 ## 📫 Contato
 
 <p>
-
-<a href="https://linkedin.com/in/borgess">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:SEUEMAIL">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
+  <a href="https://linkedin.com/in/borgess">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  <a href="mailto:borges1202@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
 </p>
