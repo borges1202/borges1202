@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá, eu sou o Borges! 👋
 
-<!--
-**borges1202/borges1202** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de desenvolvimento de software e estou construindo projetos para evoluir meus conhecimentos em programação, lógica e orientação a objetos.
 
-Here are some ideas to get you started:
+## 🚀 Tecnologias em estudo
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- Python
+- Programação Orientada a Objetos (POO)
+- Git e GitHub
+
+## 📌 Projetos em destaque
+
+- **[ControlMed_api](https://github.com/borges1202/ControlMed_api)** — projeto desenvolvido em Java.
+- **[RestaurantePython](https://github.com/borges1202/RestaurantePython)** — aplicação em Python para praticar classes, encapsulamento, avaliações e média de notas.
+
+## 📚 Atualmente
+
+- Aprofundando meus estudos em Java e Python.
+- Praticando modelagem de classes e boas práticas de POO.
+- Evoluindo meus projetos com commits frequentes no GitHub.
+
+## 📫 Contato
+
+- E-mail: [borges1202@gmail.com](mailto:borges1202@gmail.com)
+
+---
+
+_"Aprender programação é construir, errar, corrigir e melhorar um pouco a cada dia."_
