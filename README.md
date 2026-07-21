@@ -1,29 +1,106 @@
-# Olá, eu sou o Borges! 👋
+<h1 align="center">Olá! Eu sou o Arthur Borges 👋</h1>
 
-Sou estudante de desenvolvimento de software e estou construindo projetos para evoluir meus conhecimentos em programação, lógica e orientação a objetos.
+<p align="center">
+  Desenvolvedor Backend Java • Python • Spring Boot
+</p>
 
-## 🚀 Tecnologias em estudo
-
-- Java
-- Python
-- Programação Orientada a Objetos (POO)
-- Git e GitHub
-
-## 📌 Projetos em destaque
-
-- **[ControlMed_api](https://github.com/borges1202/ControlMed_api)** — projeto desenvolvido em Java.
-- **[RestaurantePython](https://github.com/borges1202/RestaurantePython)** — aplicação em Python para praticar classes, encapsulamento, avaliações e média de notas.
-
-## 📚 Atualmente
-
-- Aprofundando meus estudos em Java e Python.
-- Praticando modelagem de classes e boas práticas de POO.
-- Evoluindo meus projetos com commits frequentes no GitHub.
-
-## 📫 Contato
-
-- E-mail: [borges1202@gmail.com](mailto:borges1202@gmail.com)
+<p align="center">
+  Apaixonado por tecnologia, programação e por transformar ideias em soluções.
+  Atualmente estou aprofundando meus conhecimentos em desenvolvimento backend,
+  arquitetura de software e construção de APIs REST.
+</p>
 
 ---
 
-_"Aprender programação é construir, errar, corrigir e melhorar um pouco a cada dia."_
+## 👨‍💻 Sobre mim
+
+- 💼 Desenvolvedor Backend em constante evolução
+- ☕ Focado em Java e Spring Boot
+- 🐍 Experiência com Python para automações e APIs
+- 🗄️ Estudando bancos de dados relacionais e SQL
+- 📚 Sempre desenvolvendo novos projetos para aprender na prática
+- 📍 Goiânia - GO, Brasil
+
+---
+
+## 🚀 Tecnologias
+
+### Linguagens
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,python" />
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=spring" />
+</p>
+
+### Banco de Dados
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### Ferramentas
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,idea,vscode" />
+</p>
+
+---
+
+## 📖 Atualmente estudando
+
+- Spring Boot
+- APIs REST
+- Docker
+- SQL
+- Arquitetura de Software
+- Clean Code
+- Inteligência Artificial aplicada à automação
+
+---
+
+## ⭐ Projetos em destaque
+
+🔹 **ControlMed API**
+
+API REST desenvolvida com Java para gerenciamento de medicamentos.
+
+**Tecnologias**
+
+- Java
+- Spring Boot
+- REST API
+
+---
+
+🔹 **Python API**
+
+Projeto voltado ao estudo de consumo e criação de APIs utilizando Python.
+
+---
+
+## 🎯 Objetivo
+
+Meu objetivo é construir uma carreira como desenvolvedor backend, criando aplicações escaláveis, bem estruturadas e que gerem impacto real.
+
+Acredito que aprender continuamente e desenvolver projetos práticos é a melhor forma de evoluir como engenheiro de software.
+
+---
+
+## 📫 Contato
+
+<p>
+
+<a href="https://linkedin.com/in/borgess">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:SEUEMAIL">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+</p>
