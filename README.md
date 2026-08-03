@@ -88,40 +88,11 @@ https://github.com/borges1202/ControlMed_api
 
 ---
 
-## Restaurante Python
-
-Projeto desenvolvido para praticar Programação Orientada a Objetos utilizando Python.
-
-### Conceitos aplicados
-
-- Classes
-- Objetos
-- Encapsulamento
-- Métodos
-- Organização de código
-
-**Repositório:**  
-https://github.com/borges1202/RestaurantePython
-
----
-
 # Projeto atual
 
 Atualmente estou desenvolvendo um Sistema de Gestão de Estoque em Python utilizando FastAPI.
 
 O projeto está sendo construído como um MVP completo, contemplando documentação, arquitetura, banco de dados, autenticação, movimentações de estoque e boas práticas de desenvolvimento backend.
-
----
-
-# Estatísticas
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=borges1202&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=borges1202&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
 
 ---
 
