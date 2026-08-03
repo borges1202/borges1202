@@ -93,18 +93,6 @@ O projeto aplica conceitos relacionados à criação de endpoints, organização
 
 ---
 
-### Restaurante Python
-
-Aplicação desenvolvida para praticar os fundamentos da programação orientada a objetos em Python.
-
-O projeto trabalha com cadastro de restaurantes, avaliações, cálculo de médias, classes, métodos e encapsulamento.
-
-**Tecnologias:** Python e programação orientada a objetos.
-
-[Ver repositório](https://github.com/borges1202/RestaurantePython)
-
----
-
 ## Atualmente estudando
 
 * Desenvolvimento de APIs REST;
