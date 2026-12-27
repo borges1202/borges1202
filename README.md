@@ -86,9 +86,9 @@ Sou o Arthur. Na **[Astial](https://astial.com.br)** eu crio, de ponta a ponta, 
 ### Atividade
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=borges1202&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=borges1202&theme=github_dark" alt="Resumo de contribuições" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=borges1202&theme=github-compact&hide_border=true&area=true" alt="Gráfico de atividade">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=borges1202&theme=github_dark&utcOffset=-3" alt="Horários em que mais programo" height="170">
 </p>
